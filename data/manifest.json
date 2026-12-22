@@ -1,0 +1,107 @@
+{
+  "synthetic": true,
+  "clinicalValidation": false,
+  "patientCount": 500,
+  "files": [
+    {
+      "file": "allergies.json",
+      "records": 63,
+      "sha256": "5f97ed7e252a4e52a1780969dec6701723c8e36b64aac066b53161e67f768efb"
+    },
+    {
+      "file": "care_plans.json",
+      "records": 500,
+      "sha256": "8e07c4b0561e21f7933f269de218a170d644f65ce2b1da817657f9b25c8b1f82"
+    },
+    {
+      "file": "clinical_notes.json",
+      "records": 500,
+      "sha256": "f5dc6dcc7c719c7b5c1440b33e09825f279a7fc11c17d54619574797094dffb1"
+    },
+    {
+      "file": "conditions.json",
+      "records": 500,
+      "sha256": "a195a596566551f646ab80a94b8a5389223161721004a74b42ee4060de74a1a7"
+    },
+    {
+      "file": "departments.json",
+      "records": 1,
+      "sha256": "782e4810968b118c77f9e6fba9f8b5eb5dcc71a9519f105e8a6e1acac05bf39b"
+    },
+    {
+      "file": "encounters.json",
+      "records": 500,
+      "sha256": "820e374d80a2d0e3ce4ff9f6a988d771c9b24d9972fca84774a76e22a3990c31"
+    },
+    {
+      "file": "family_history.json",
+      "records": 500,
+      "sha256": "ec674aa4020fe991f55f39f0ac31c4ed7bc3c2d3ff684ac2f6f238f6f452e9af"
+    },
+    {
+      "file": "fhir_observations.json",
+      "records": 3124,
+      "sha256": "d9c6ac9a43c83b10bef4ef0976cc6c9c8ad87b01aa96bce9bdbeb73cc1f7bf02"
+    },
+    {
+      "file": "lab_results.json",
+      "records": 3124,
+      "sha256": "db2776adea8ce5c4653b4a85fb510a930f6d959c79fd2c7628cd7a38e9b64c8f"
+    },
+    {
+      "file": "medical_history.json",
+      "records": 500,
+      "sha256": "8c2298c50c918b52a8d01ebfed77831022b1a8124562e1da196dd4966a7f1c55"
+    },
+    {
+      "file": "medication_requests.json",
+      "records": 500,
+      "sha256": "23be195b802921cc8a3d6e22fd06c240ba6255c325e680f12dd5fabfc7f9e757"
+    },
+    {
+      "file": "medications.json",
+      "records": 500,
+      "sha256": "ef62f917b04841aff7f2674f3eb36584a2c12c5680295b7db7bcbdedd44bbb52"
+    },
+    {
+      "file": "mimic_labevents.csv",
+      "records": 3124,
+      "sha256": "46c0bd0e274ecc43c7237f3829f7955936057420428860a4644d872d360a5f62"
+    },
+    {
+      "file": "observations.json",
+      "records": 3124,
+      "sha256": "a04f2f09fe8ec26d110eb827292eb73c7c1c84d5daeaab9558d41aba5cf0ddd1"
+    },
+    {
+      "file": "omop_measurement.csv",
+      "records": 3124,
+      "sha256": "9a890aa50de76a4d7c4fd9b97c735bffd7878f604a37bdcfec9ae70460edaf42"
+    },
+    {
+      "file": "organizations.json",
+      "records": 1,
+      "sha256": "64dbbc7dc1efeb035bf581c3fb124bd8f31d9ad7b7774c04f6296cb442117b27"
+    },
+    {
+      "file": "patients.json",
+      "records": 500,
+      "sha256": "1b4f8e3be33d8cd47422173eef2fe8852e28f1e9762680e2e1b1ae910709ae1e"
+    },
+    {
+      "file": "practitioners.json",
+      "records": 1,
+      "sha256": "6a63b90cf49f57a66ea12bb10df836b80294f453a3f7b897cb556f5ffc386223"
+    },
+    {
+      "file": "social_history.json",
+      "records": 500,
+      "sha256": "35af637ea263cc8c4bf4be1e6d8ca8b70fa2d3c0708c2ae4b2f9c74bc9531b81"
+    },
+    {
+      "file": "vital_signs.json",
+      "records": 10000,
+      "sha256": "3f9e0d66ca69cafc671e4a96e2ee5caa28a2809cf59f7f1e0d627d3cba806e42"
+    }
+  ]
+}

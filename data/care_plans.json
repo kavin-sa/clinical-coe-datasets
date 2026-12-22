@@ -1,0 +1,4002 @@
+[
+  {
+    "id": "care_plans-0-0",
+    "patientId": "P00001",
+    "encounterId": "E00001",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-1-1",
+    "patientId": "P00002",
+    "encounterId": "E00002",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-2-2",
+    "patientId": "P00003",
+    "encounterId": "E00003",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-3-3",
+    "patientId": "P00004",
+    "encounterId": "E00004",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-4-4",
+    "patientId": "P00005",
+    "encounterId": "E00005",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-5-5",
+    "patientId": "P00006",
+    "encounterId": "E00006",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-6-6",
+    "patientId": "P00007",
+    "encounterId": "E00007",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-7-7",
+    "patientId": "P00008",
+    "encounterId": "E00008",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-8-8",
+    "patientId": "P00009",
+    "encounterId": "E00009",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-9-9",
+    "patientId": "P00010",
+    "encounterId": "E00010",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-10-10",
+    "patientId": "P00011",
+    "encounterId": "E00011",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-11-11",
+    "patientId": "P00012",
+    "encounterId": "E00012",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-12-12",
+    "patientId": "P00013",
+    "encounterId": "E00013",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-13-13",
+    "patientId": "P00014",
+    "encounterId": "E00014",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-14-14",
+    "patientId": "P00015",
+    "encounterId": "E00015",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-15-15",
+    "patientId": "P00016",
+    "encounterId": "E00016",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-16-16",
+    "patientId": "P00017",
+    "encounterId": "E00017",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-17-17",
+    "patientId": "P00018",
+    "encounterId": "E00018",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-18-18",
+    "patientId": "P00019",
+    "encounterId": "E00019",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-19-19",
+    "patientId": "P00020",
+    "encounterId": "E00020",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-20-20",
+    "patientId": "P00021",
+    "encounterId": "E00021",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-21-21",
+    "patientId": "P00022",
+    "encounterId": "E00022",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-22-22",
+    "patientId": "P00023",
+    "encounterId": "E00023",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-23-23",
+    "patientId": "P00024",
+    "encounterId": "E00024",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-24-24",
+    "patientId": "P00025",
+    "encounterId": "E00025",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-25-25",
+    "patientId": "P00026",
+    "encounterId": "E00026",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-26-26",
+    "patientId": "P00027",
+    "encounterId": "E00027",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-27-27",
+    "patientId": "P00028",
+    "encounterId": "E00028",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-28-28",
+    "patientId": "P00029",
+    "encounterId": "E00029",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-29-29",
+    "patientId": "P00030",
+    "encounterId": "E00030",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-30-30",
+    "patientId": "P00031",
+    "encounterId": "E00031",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-31-31",
+    "patientId": "P00032",
+    "encounterId": "E00032",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-32-32",
+    "patientId": "P00033",
+    "encounterId": "E00033",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-33-33",
+    "patientId": "P00034",
+    "encounterId": "E00034",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-34-34",
+    "patientId": "P00035",
+    "encounterId": "E00035",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-35-35",
+    "patientId": "P00036",
+    "encounterId": "E00036",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-36-36",
+    "patientId": "P00037",
+    "encounterId": "E00037",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-37-37",
+    "patientId": "P00038",
+    "encounterId": "E00038",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-38-38",
+    "patientId": "P00039",
+    "encounterId": "E00039",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-39-39",
+    "patientId": "P00040",
+    "encounterId": "E00040",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-40-40",
+    "patientId": "P00041",
+    "encounterId": "E00041",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-41-41",
+    "patientId": "P00042",
+    "encounterId": "E00042",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-42-42",
+    "patientId": "P00043",
+    "encounterId": "E00043",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-43-43",
+    "patientId": "P00044",
+    "encounterId": "E00044",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-44-44",
+    "patientId": "P00045",
+    "encounterId": "E00045",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-45-45",
+    "patientId": "P00046",
+    "encounterId": "E00046",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-46-46",
+    "patientId": "P00047",
+    "encounterId": "E00047",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-47-47",
+    "patientId": "P00048",
+    "encounterId": "E00048",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-48-48",
+    "patientId": "P00049",
+    "encounterId": "E00049",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-49-49",
+    "patientId": "P00050",
+    "encounterId": "E00050",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-50-50",
+    "patientId": "P00051",
+    "encounterId": "E00051",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-51-51",
+    "patientId": "P00052",
+    "encounterId": "E00052",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-52-52",
+    "patientId": "P00053",
+    "encounterId": "E00053",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-53-53",
+    "patientId": "P00054",
+    "encounterId": "E00054",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-54-54",
+    "patientId": "P00055",
+    "encounterId": "E00055",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-55-55",
+    "patientId": "P00056",
+    "encounterId": "E00056",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-56-56",
+    "patientId": "P00057",
+    "encounterId": "E00057",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-57-57",
+    "patientId": "P00058",
+    "encounterId": "E00058",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-58-58",
+    "patientId": "P00059",
+    "encounterId": "E00059",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-59-59",
+    "patientId": "P00060",
+    "encounterId": "E00060",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-60-60",
+    "patientId": "P00061",
+    "encounterId": "E00061",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-61-61",
+    "patientId": "P00062",
+    "encounterId": "E00062",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-62-62",
+    "patientId": "P00063",
+    "encounterId": "E00063",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-63-63",
+    "patientId": "P00064",
+    "encounterId": "E00064",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-64-64",
+    "patientId": "P00065",
+    "encounterId": "E00065",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-65-65",
+    "patientId": "P00066",
+    "encounterId": "E00066",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-66-66",
+    "patientId": "P00067",
+    "encounterId": "E00067",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-67-67",
+    "patientId": "P00068",
+    "encounterId": "E00068",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-68-68",
+    "patientId": "P00069",
+    "encounterId": "E00069",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-69-69",
+    "patientId": "P00070",
+    "encounterId": "E00070",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-70-70",
+    "patientId": "P00071",
+    "encounterId": "E00071",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-71-71",
+    "patientId": "P00072",
+    "encounterId": "E00072",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-72-72",
+    "patientId": "P00073",
+    "encounterId": "E00073",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-73-73",
+    "patientId": "P00074",
+    "encounterId": "E00074",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-74-74",
+    "patientId": "P00075",
+    "encounterId": "E00075",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-75-75",
+    "patientId": "P00076",
+    "encounterId": "E00076",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-76-76",
+    "patientId": "P00077",
+    "encounterId": "E00077",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-77-77",
+    "patientId": "P00078",
+    "encounterId": "E00078",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-78-78",
+    "patientId": "P00079",
+    "encounterId": "E00079",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-79-79",
+    "patientId": "P00080",
+    "encounterId": "E00080",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-80-80",
+    "patientId": "P00081",
+    "encounterId": "E00081",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-81-81",
+    "patientId": "P00082",
+    "encounterId": "E00082",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-82-82",
+    "patientId": "P00083",
+    "encounterId": "E00083",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-83-83",
+    "patientId": "P00084",
+    "encounterId": "E00084",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-84-84",
+    "patientId": "P00085",
+    "encounterId": "E00085",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-85-85",
+    "patientId": "P00086",
+    "encounterId": "E00086",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-86-86",
+    "patientId": "P00087",
+    "encounterId": "E00087",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-87-87",
+    "patientId": "P00088",
+    "encounterId": "E00088",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-88-88",
+    "patientId": "P00089",
+    "encounterId": "E00089",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-89-89",
+    "patientId": "P00090",
+    "encounterId": "E00090",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-90-90",
+    "patientId": "P00091",
+    "encounterId": "E00091",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-91-91",
+    "patientId": "P00092",
+    "encounterId": "E00092",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-92-92",
+    "patientId": "P00093",
+    "encounterId": "E00093",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-93-93",
+    "patientId": "P00094",
+    "encounterId": "E00094",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-94-94",
+    "patientId": "P00095",
+    "encounterId": "E00095",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-95-95",
+    "patientId": "P00096",
+    "encounterId": "E00096",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-96-96",
+    "patientId": "P00097",
+    "encounterId": "E00097",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-97-97",
+    "patientId": "P00098",
+    "encounterId": "E00098",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-98-98",
+    "patientId": "P00099",
+    "encounterId": "E00099",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-99-99",
+    "patientId": "P00100",
+    "encounterId": "E00100",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-100-100",
+    "patientId": "P00101",
+    "encounterId": "E00101",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-101-101",
+    "patientId": "P00102",
+    "encounterId": "E00102",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-102-102",
+    "patientId": "P00103",
+    "encounterId": "E00103",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-103-103",
+    "patientId": "P00104",
+    "encounterId": "E00104",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-104-104",
+    "patientId": "P00105",
+    "encounterId": "E00105",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-105-105",
+    "patientId": "P00106",
+    "encounterId": "E00106",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-106-106",
+    "patientId": "P00107",
+    "encounterId": "E00107",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-107-107",
+    "patientId": "P00108",
+    "encounterId": "E00108",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-108-108",
+    "patientId": "P00109",
+    "encounterId": "E00109",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-109-109",
+    "patientId": "P00110",
+    "encounterId": "E00110",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-110-110",
+    "patientId": "P00111",
+    "encounterId": "E00111",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-111-111",
+    "patientId": "P00112",
+    "encounterId": "E00112",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-112-112",
+    "patientId": "P00113",
+    "encounterId": "E00113",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-113-113",
+    "patientId": "P00114",
+    "encounterId": "E00114",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-114-114",
+    "patientId": "P00115",
+    "encounterId": "E00115",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-115-115",
+    "patientId": "P00116",
+    "encounterId": "E00116",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-116-116",
+    "patientId": "P00117",
+    "encounterId": "E00117",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-117-117",
+    "patientId": "P00118",
+    "encounterId": "E00118",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-118-118",
+    "patientId": "P00119",
+    "encounterId": "E00119",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-119-119",
+    "patientId": "P00120",
+    "encounterId": "E00120",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-120-120",
+    "patientId": "P00121",
+    "encounterId": "E00121",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-121-121",
+    "patientId": "P00122",
+    "encounterId": "E00122",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-122-122",
+    "patientId": "P00123",
+    "encounterId": "E00123",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-123-123",
+    "patientId": "P00124",
+    "encounterId": "E00124",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-124-124",
+    "patientId": "P00125",
+    "encounterId": "E00125",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-125-125",
+    "patientId": "P00126",
+    "encounterId": "E00126",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-126-126",
+    "patientId": "P00127",
+    "encounterId": "E00127",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-127-127",
+    "patientId": "P00128",
+    "encounterId": "E00128",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-128-128",
+    "patientId": "P00129",
+    "encounterId": "E00129",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-129-129",
+    "patientId": "P00130",
+    "encounterId": "E00130",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-130-130",
+    "patientId": "P00131",
+    "encounterId": "E00131",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-131-131",
+    "patientId": "P00132",
+    "encounterId": "E00132",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-132-132",
+    "patientId": "P00133",
+    "encounterId": "E00133",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-133-133",
+    "patientId": "P00134",
+    "encounterId": "E00134",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-134-134",
+    "patientId": "P00135",
+    "encounterId": "E00135",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-135-135",
+    "patientId": "P00136",
+    "encounterId": "E00136",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-136-136",
+    "patientId": "P00137",
+    "encounterId": "E00137",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-137-137",
+    "patientId": "P00138",
+    "encounterId": "E00138",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-138-138",
+    "patientId": "P00139",
+    "encounterId": "E00139",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-139-139",
+    "patientId": "P00140",
+    "encounterId": "E00140",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-140-140",
+    "patientId": "P00141",
+    "encounterId": "E00141",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-141-141",
+    "patientId": "P00142",
+    "encounterId": "E00142",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-142-142",
+    "patientId": "P00143",
+    "encounterId": "E00143",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-143-143",
+    "patientId": "P00144",
+    "encounterId": "E00144",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-144-144",
+    "patientId": "P00145",
+    "encounterId": "E00145",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-145-145",
+    "patientId": "P00146",
+    "encounterId": "E00146",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-146-146",
+    "patientId": "P00147",
+    "encounterId": "E00147",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-147-147",
+    "patientId": "P00148",
+    "encounterId": "E00148",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-148-148",
+    "patientId": "P00149",
+    "encounterId": "E00149",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-149-149",
+    "patientId": "P00150",
+    "encounterId": "E00150",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-150-150",
+    "patientId": "P00151",
+    "encounterId": "E00151",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-151-151",
+    "patientId": "P00152",
+    "encounterId": "E00152",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-152-152",
+    "patientId": "P00153",
+    "encounterId": "E00153",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-153-153",
+    "patientId": "P00154",
+    "encounterId": "E00154",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-154-154",
+    "patientId": "P00155",
+    "encounterId": "E00155",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-155-155",
+    "patientId": "P00156",
+    "encounterId": "E00156",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-156-156",
+    "patientId": "P00157",
+    "encounterId": "E00157",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-157-157",
+    "patientId": "P00158",
+    "encounterId": "E00158",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-158-158",
+    "patientId": "P00159",
+    "encounterId": "E00159",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-159-159",
+    "patientId": "P00160",
+    "encounterId": "E00160",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-160-160",
+    "patientId": "P00161",
+    "encounterId": "E00161",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-161-161",
+    "patientId": "P00162",
+    "encounterId": "E00162",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-162-162",
+    "patientId": "P00163",
+    "encounterId": "E00163",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-163-163",
+    "patientId": "P00164",
+    "encounterId": "E00164",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-164-164",
+    "patientId": "P00165",
+    "encounterId": "E00165",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-165-165",
+    "patientId": "P00166",
+    "encounterId": "E00166",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-166-166",
+    "patientId": "P00167",
+    "encounterId": "E00167",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-167-167",
+    "patientId": "P00168",
+    "encounterId": "E00168",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-168-168",
+    "patientId": "P00169",
+    "encounterId": "E00169",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-169-169",
+    "patientId": "P00170",
+    "encounterId": "E00170",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-170-170",
+    "patientId": "P00171",
+    "encounterId": "E00171",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-171-171",
+    "patientId": "P00172",
+    "encounterId": "E00172",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-172-172",
+    "patientId": "P00173",
+    "encounterId": "E00173",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-173-173",
+    "patientId": "P00174",
+    "encounterId": "E00174",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-174-174",
+    "patientId": "P00175",
+    "encounterId": "E00175",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-175-175",
+    "patientId": "P00176",
+    "encounterId": "E00176",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-176-176",
+    "patientId": "P00177",
+    "encounterId": "E00177",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-177-177",
+    "patientId": "P00178",
+    "encounterId": "E00178",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-178-178",
+    "patientId": "P00179",
+    "encounterId": "E00179",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-179-179",
+    "patientId": "P00180",
+    "encounterId": "E00180",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-180-180",
+    "patientId": "P00181",
+    "encounterId": "E00181",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-181-181",
+    "patientId": "P00182",
+    "encounterId": "E00182",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-182-182",
+    "patientId": "P00183",
+    "encounterId": "E00183",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-183-183",
+    "patientId": "P00184",
+    "encounterId": "E00184",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-184-184",
+    "patientId": "P00185",
+    "encounterId": "E00185",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-185-185",
+    "patientId": "P00186",
+    "encounterId": "E00186",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-186-186",
+    "patientId": "P00187",
+    "encounterId": "E00187",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-187-187",
+    "patientId": "P00188",
+    "encounterId": "E00188",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-188-188",
+    "patientId": "P00189",
+    "encounterId": "E00189",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-189-189",
+    "patientId": "P00190",
+    "encounterId": "E00190",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-190-190",
+    "patientId": "P00191",
+    "encounterId": "E00191",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-191-191",
+    "patientId": "P00192",
+    "encounterId": "E00192",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-192-192",
+    "patientId": "P00193",
+    "encounterId": "E00193",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-193-193",
+    "patientId": "P00194",
+    "encounterId": "E00194",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-194-194",
+    "patientId": "P00195",
+    "encounterId": "E00195",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-195-195",
+    "patientId": "P00196",
+    "encounterId": "E00196",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-196-196",
+    "patientId": "P00197",
+    "encounterId": "E00197",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-197-197",
+    "patientId": "P00198",
+    "encounterId": "E00198",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-198-198",
+    "patientId": "P00199",
+    "encounterId": "E00199",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-199-199",
+    "patientId": "P00200",
+    "encounterId": "E00200",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-200-200",
+    "patientId": "P00201",
+    "encounterId": "E00201",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-201-201",
+    "patientId": "P00202",
+    "encounterId": "E00202",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-202-202",
+    "patientId": "P00203",
+    "encounterId": "E00203",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-203-203",
+    "patientId": "P00204",
+    "encounterId": "E00204",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-204-204",
+    "patientId": "P00205",
+    "encounterId": "E00205",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-205-205",
+    "patientId": "P00206",
+    "encounterId": "E00206",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-206-206",
+    "patientId": "P00207",
+    "encounterId": "E00207",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-207-207",
+    "patientId": "P00208",
+    "encounterId": "E00208",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-208-208",
+    "patientId": "P00209",
+    "encounterId": "E00209",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-209-209",
+    "patientId": "P00210",
+    "encounterId": "E00210",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-210-210",
+    "patientId": "P00211",
+    "encounterId": "E00211",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-211-211",
+    "patientId": "P00212",
+    "encounterId": "E00212",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-212-212",
+    "patientId": "P00213",
+    "encounterId": "E00213",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-213-213",
+    "patientId": "P00214",
+    "encounterId": "E00214",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-214-214",
+    "patientId": "P00215",
+    "encounterId": "E00215",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-215-215",
+    "patientId": "P00216",
+    "encounterId": "E00216",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-216-216",
+    "patientId": "P00217",
+    "encounterId": "E00217",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-217-217",
+    "patientId": "P00218",
+    "encounterId": "E00218",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-218-218",
+    "patientId": "P00219",
+    "encounterId": "E00219",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-219-219",
+    "patientId": "P00220",
+    "encounterId": "E00220",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-220-220",
+    "patientId": "P00221",
+    "encounterId": "E00221",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-221-221",
+    "patientId": "P00222",
+    "encounterId": "E00222",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-222-222",
+    "patientId": "P00223",
+    "encounterId": "E00223",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-223-223",
+    "patientId": "P00224",
+    "encounterId": "E00224",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-224-224",
+    "patientId": "P00225",
+    "encounterId": "E00225",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-225-225",
+    "patientId": "P00226",
+    "encounterId": "E00226",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-226-226",
+    "patientId": "P00227",
+    "encounterId": "E00227",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-227-227",
+    "patientId": "P00228",
+    "encounterId": "E00228",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-228-228",
+    "patientId": "P00229",
+    "encounterId": "E00229",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-229-229",
+    "patientId": "P00230",
+    "encounterId": "E00230",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-230-230",
+    "patientId": "P00231",
+    "encounterId": "E00231",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-231-231",
+    "patientId": "P00232",
+    "encounterId": "E00232",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-232-232",
+    "patientId": "P00233",
+    "encounterId": "E00233",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-233-233",
+    "patientId": "P00234",
+    "encounterId": "E00234",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-234-234",
+    "patientId": "P00235",
+    "encounterId": "E00235",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-235-235",
+    "patientId": "P00236",
+    "encounterId": "E00236",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-236-236",
+    "patientId": "P00237",
+    "encounterId": "E00237",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-237-237",
+    "patientId": "P00238",
+    "encounterId": "E00238",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-238-238",
+    "patientId": "P00239",
+    "encounterId": "E00239",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-239-239",
+    "patientId": "P00240",
+    "encounterId": "E00240",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-240-240",
+    "patientId": "P00241",
+    "encounterId": "E00241",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-241-241",
+    "patientId": "P00242",
+    "encounterId": "E00242",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-242-242",
+    "patientId": "P00243",
+    "encounterId": "E00243",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-243-243",
+    "patientId": "P00244",
+    "encounterId": "E00244",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-244-244",
+    "patientId": "P00245",
+    "encounterId": "E00245",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-245-245",
+    "patientId": "P00246",
+    "encounterId": "E00246",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-246-246",
+    "patientId": "P00247",
+    "encounterId": "E00247",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-247-247",
+    "patientId": "P00248",
+    "encounterId": "E00248",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-248-248",
+    "patientId": "P00249",
+    "encounterId": "E00249",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-249-249",
+    "patientId": "P00250",
+    "encounterId": "E00250",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-250-250",
+    "patientId": "P00251",
+    "encounterId": "E00251",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-251-251",
+    "patientId": "P00252",
+    "encounterId": "E00252",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-252-252",
+    "patientId": "P00253",
+    "encounterId": "E00253",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-253-253",
+    "patientId": "P00254",
+    "encounterId": "E00254",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-254-254",
+    "patientId": "P00255",
+    "encounterId": "E00255",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-255-255",
+    "patientId": "P00256",
+    "encounterId": "E00256",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-256-256",
+    "patientId": "P00257",
+    "encounterId": "E00257",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-257-257",
+    "patientId": "P00258",
+    "encounterId": "E00258",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-258-258",
+    "patientId": "P00259",
+    "encounterId": "E00259",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-259-259",
+    "patientId": "P00260",
+    "encounterId": "E00260",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-260-260",
+    "patientId": "P00261",
+    "encounterId": "E00261",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-261-261",
+    "patientId": "P00262",
+    "encounterId": "E00262",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-262-262",
+    "patientId": "P00263",
+    "encounterId": "E00263",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-263-263",
+    "patientId": "P00264",
+    "encounterId": "E00264",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-264-264",
+    "patientId": "P00265",
+    "encounterId": "E00265",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-265-265",
+    "patientId": "P00266",
+    "encounterId": "E00266",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-266-266",
+    "patientId": "P00267",
+    "encounterId": "E00267",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-267-267",
+    "patientId": "P00268",
+    "encounterId": "E00268",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-268-268",
+    "patientId": "P00269",
+    "encounterId": "E00269",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-269-269",
+    "patientId": "P00270",
+    "encounterId": "E00270",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-270-270",
+    "patientId": "P00271",
+    "encounterId": "E00271",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-271-271",
+    "patientId": "P00272",
+    "encounterId": "E00272",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-272-272",
+    "patientId": "P00273",
+    "encounterId": "E00273",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-273-273",
+    "patientId": "P00274",
+    "encounterId": "E00274",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-274-274",
+    "patientId": "P00275",
+    "encounterId": "E00275",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-275-275",
+    "patientId": "P00276",
+    "encounterId": "E00276",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-276-276",
+    "patientId": "P00277",
+    "encounterId": "E00277",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-277-277",
+    "patientId": "P00278",
+    "encounterId": "E00278",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-278-278",
+    "patientId": "P00279",
+    "encounterId": "E00279",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-279-279",
+    "patientId": "P00280",
+    "encounterId": "E00280",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-280-280",
+    "patientId": "P00281",
+    "encounterId": "E00281",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-281-281",
+    "patientId": "P00282",
+    "encounterId": "E00282",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-282-282",
+    "patientId": "P00283",
+    "encounterId": "E00283",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-283-283",
+    "patientId": "P00284",
+    "encounterId": "E00284",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-284-284",
+    "patientId": "P00285",
+    "encounterId": "E00285",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-285-285",
+    "patientId": "P00286",
+    "encounterId": "E00286",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-286-286",
+    "patientId": "P00287",
+    "encounterId": "E00287",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-287-287",
+    "patientId": "P00288",
+    "encounterId": "E00288",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-288-288",
+    "patientId": "P00289",
+    "encounterId": "E00289",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-289-289",
+    "patientId": "P00290",
+    "encounterId": "E00290",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-290-290",
+    "patientId": "P00291",
+    "encounterId": "E00291",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-291-291",
+    "patientId": "P00292",
+    "encounterId": "E00292",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-292-292",
+    "patientId": "P00293",
+    "encounterId": "E00293",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-293-293",
+    "patientId": "P00294",
+    "encounterId": "E00294",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-294-294",
+    "patientId": "P00295",
+    "encounterId": "E00295",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-295-295",
+    "patientId": "P00296",
+    "encounterId": "E00296",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-296-296",
+    "patientId": "P00297",
+    "encounterId": "E00297",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-297-297",
+    "patientId": "P00298",
+    "encounterId": "E00298",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-298-298",
+    "patientId": "P00299",
+    "encounterId": "E00299",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-299-299",
+    "patientId": "P00300",
+    "encounterId": "E00300",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-300-300",
+    "patientId": "P00301",
+    "encounterId": "E00301",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-301-301",
+    "patientId": "P00302",
+    "encounterId": "E00302",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-302-302",
+    "patientId": "P00303",
+    "encounterId": "E00303",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-303-303",
+    "patientId": "P00304",
+    "encounterId": "E00304",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-304-304",
+    "patientId": "P00305",
+    "encounterId": "E00305",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-305-305",
+    "patientId": "P00306",
+    "encounterId": "E00306",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-306-306",
+    "patientId": "P00307",
+    "encounterId": "E00307",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-307-307",
+    "patientId": "P00308",
+    "encounterId": "E00308",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-308-308",
+    "patientId": "P00309",
+    "encounterId": "E00309",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-309-309",
+    "patientId": "P00310",
+    "encounterId": "E00310",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-310-310",
+    "patientId": "P00311",
+    "encounterId": "E00311",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-311-311",
+    "patientId": "P00312",
+    "encounterId": "E00312",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-312-312",
+    "patientId": "P00313",
+    "encounterId": "E00313",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-313-313",
+    "patientId": "P00314",
+    "encounterId": "E00314",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-314-314",
+    "patientId": "P00315",
+    "encounterId": "E00315",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-315-315",
+    "patientId": "P00316",
+    "encounterId": "E00316",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-316-316",
+    "patientId": "P00317",
+    "encounterId": "E00317",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-317-317",
+    "patientId": "P00318",
+    "encounterId": "E00318",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-318-318",
+    "patientId": "P00319",
+    "encounterId": "E00319",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-319-319",
+    "patientId": "P00320",
+    "encounterId": "E00320",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-320-320",
+    "patientId": "P00321",
+    "encounterId": "E00321",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-321-321",
+    "patientId": "P00322",
+    "encounterId": "E00322",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-322-322",
+    "patientId": "P00323",
+    "encounterId": "E00323",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-323-323",
+    "patientId": "P00324",
+    "encounterId": "E00324",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-324-324",
+    "patientId": "P00325",
+    "encounterId": "E00325",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-325-325",
+    "patientId": "P00326",
+    "encounterId": "E00326",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-326-326",
+    "patientId": "P00327",
+    "encounterId": "E00327",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-327-327",
+    "patientId": "P00328",
+    "encounterId": "E00328",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-328-328",
+    "patientId": "P00329",
+    "encounterId": "E00329",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-329-329",
+    "patientId": "P00330",
+    "encounterId": "E00330",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-330-330",
+    "patientId": "P00331",
+    "encounterId": "E00331",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-331-331",
+    "patientId": "P00332",
+    "encounterId": "E00332",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-332-332",
+    "patientId": "P00333",
+    "encounterId": "E00333",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-333-333",
+    "patientId": "P00334",
+    "encounterId": "E00334",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-334-334",
+    "patientId": "P00335",
+    "encounterId": "E00335",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-335-335",
+    "patientId": "P00336",
+    "encounterId": "E00336",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-336-336",
+    "patientId": "P00337",
+    "encounterId": "E00337",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-337-337",
+    "patientId": "P00338",
+    "encounterId": "E00338",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-338-338",
+    "patientId": "P00339",
+    "encounterId": "E00339",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-339-339",
+    "patientId": "P00340",
+    "encounterId": "E00340",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-340-340",
+    "patientId": "P00341",
+    "encounterId": "E00341",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-341-341",
+    "patientId": "P00342",
+    "encounterId": "E00342",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-342-342",
+    "patientId": "P00343",
+    "encounterId": "E00343",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-343-343",
+    "patientId": "P00344",
+    "encounterId": "E00344",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-344-344",
+    "patientId": "P00345",
+    "encounterId": "E00345",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-345-345",
+    "patientId": "P00346",
+    "encounterId": "E00346",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-346-346",
+    "patientId": "P00347",
+    "encounterId": "E00347",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-347-347",
+    "patientId": "P00348",
+    "encounterId": "E00348",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-348-348",
+    "patientId": "P00349",
+    "encounterId": "E00349",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-349-349",
+    "patientId": "P00350",
+    "encounterId": "E00350",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-350-350",
+    "patientId": "P00351",
+    "encounterId": "E00351",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-351-351",
+    "patientId": "P00352",
+    "encounterId": "E00352",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-352-352",
+    "patientId": "P00353",
+    "encounterId": "E00353",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-353-353",
+    "patientId": "P00354",
+    "encounterId": "E00354",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-354-354",
+    "patientId": "P00355",
+    "encounterId": "E00355",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-355-355",
+    "patientId": "P00356",
+    "encounterId": "E00356",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-356-356",
+    "patientId": "P00357",
+    "encounterId": "E00357",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-357-357",
+    "patientId": "P00358",
+    "encounterId": "E00358",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-358-358",
+    "patientId": "P00359",
+    "encounterId": "E00359",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-359-359",
+    "patientId": "P00360",
+    "encounterId": "E00360",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-360-360",
+    "patientId": "P00361",
+    "encounterId": "E00361",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-361-361",
+    "patientId": "P00362",
+    "encounterId": "E00362",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-362-362",
+    "patientId": "P00363",
+    "encounterId": "E00363",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-363-363",
+    "patientId": "P00364",
+    "encounterId": "E00364",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-364-364",
+    "patientId": "P00365",
+    "encounterId": "E00365",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-365-365",
+    "patientId": "P00366",
+    "encounterId": "E00366",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-366-366",
+    "patientId": "P00367",
+    "encounterId": "E00367",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-367-367",
+    "patientId": "P00368",
+    "encounterId": "E00368",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-368-368",
+    "patientId": "P00369",
+    "encounterId": "E00369",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-369-369",
+    "patientId": "P00370",
+    "encounterId": "E00370",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-370-370",
+    "patientId": "P00371",
+    "encounterId": "E00371",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-371-371",
+    "patientId": "P00372",
+    "encounterId": "E00372",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-372-372",
+    "patientId": "P00373",
+    "encounterId": "E00373",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-373-373",
+    "patientId": "P00374",
+    "encounterId": "E00374",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-374-374",
+    "patientId": "P00375",
+    "encounterId": "E00375",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-375-375",
+    "patientId": "P00376",
+    "encounterId": "E00376",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-376-376",
+    "patientId": "P00377",
+    "encounterId": "E00377",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-377-377",
+    "patientId": "P00378",
+    "encounterId": "E00378",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-378-378",
+    "patientId": "P00379",
+    "encounterId": "E00379",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-379-379",
+    "patientId": "P00380",
+    "encounterId": "E00380",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-380-380",
+    "patientId": "P00381",
+    "encounterId": "E00381",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-381-381",
+    "patientId": "P00382",
+    "encounterId": "E00382",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-382-382",
+    "patientId": "P00383",
+    "encounterId": "E00383",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-383-383",
+    "patientId": "P00384",
+    "encounterId": "E00384",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-384-384",
+    "patientId": "P00385",
+    "encounterId": "E00385",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-385-385",
+    "patientId": "P00386",
+    "encounterId": "E00386",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-386-386",
+    "patientId": "P00387",
+    "encounterId": "E00387",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-387-387",
+    "patientId": "P00388",
+    "encounterId": "E00388",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-388-388",
+    "patientId": "P00389",
+    "encounterId": "E00389",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-389-389",
+    "patientId": "P00390",
+    "encounterId": "E00390",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-390-390",
+    "patientId": "P00391",
+    "encounterId": "E00391",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-391-391",
+    "patientId": "P00392",
+    "encounterId": "E00392",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-392-392",
+    "patientId": "P00393",
+    "encounterId": "E00393",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-393-393",
+    "patientId": "P00394",
+    "encounterId": "E00394",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-394-394",
+    "patientId": "P00395",
+    "encounterId": "E00395",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-395-395",
+    "patientId": "P00396",
+    "encounterId": "E00396",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-396-396",
+    "patientId": "P00397",
+    "encounterId": "E00397",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-397-397",
+    "patientId": "P00398",
+    "encounterId": "E00398",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-398-398",
+    "patientId": "P00399",
+    "encounterId": "E00399",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-399-399",
+    "patientId": "P00400",
+    "encounterId": "E00400",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-400-400",
+    "patientId": "P00401",
+    "encounterId": "E00401",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-401-401",
+    "patientId": "P00402",
+    "encounterId": "E00402",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-402-402",
+    "patientId": "P00403",
+    "encounterId": "E00403",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-403-403",
+    "patientId": "P00404",
+    "encounterId": "E00404",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-404-404",
+    "patientId": "P00405",
+    "encounterId": "E00405",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-405-405",
+    "patientId": "P00406",
+    "encounterId": "E00406",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-406-406",
+    "patientId": "P00407",
+    "encounterId": "E00407",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-407-407",
+    "patientId": "P00408",
+    "encounterId": "E00408",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-408-408",
+    "patientId": "P00409",
+    "encounterId": "E00409",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-409-409",
+    "patientId": "P00410",
+    "encounterId": "E00410",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-410-410",
+    "patientId": "P00411",
+    "encounterId": "E00411",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-411-411",
+    "patientId": "P00412",
+    "encounterId": "E00412",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-412-412",
+    "patientId": "P00413",
+    "encounterId": "E00413",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-413-413",
+    "patientId": "P00414",
+    "encounterId": "E00414",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-414-414",
+    "patientId": "P00415",
+    "encounterId": "E00415",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-415-415",
+    "patientId": "P00416",
+    "encounterId": "E00416",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-416-416",
+    "patientId": "P00417",
+    "encounterId": "E00417",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-417-417",
+    "patientId": "P00418",
+    "encounterId": "E00418",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-418-418",
+    "patientId": "P00419",
+    "encounterId": "E00419",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-419-419",
+    "patientId": "P00420",
+    "encounterId": "E00420",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-420-420",
+    "patientId": "P00421",
+    "encounterId": "E00421",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-421-421",
+    "patientId": "P00422",
+    "encounterId": "E00422",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-422-422",
+    "patientId": "P00423",
+    "encounterId": "E00423",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-423-423",
+    "patientId": "P00424",
+    "encounterId": "E00424",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-424-424",
+    "patientId": "P00425",
+    "encounterId": "E00425",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-425-425",
+    "patientId": "P00426",
+    "encounterId": "E00426",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-426-426",
+    "patientId": "P00427",
+    "encounterId": "E00427",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-427-427",
+    "patientId": "P00428",
+    "encounterId": "E00428",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-428-428",
+    "patientId": "P00429",
+    "encounterId": "E00429",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-429-429",
+    "patientId": "P00430",
+    "encounterId": "E00430",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-430-430",
+    "patientId": "P00431",
+    "encounterId": "E00431",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-431-431",
+    "patientId": "P00432",
+    "encounterId": "E00432",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-432-432",
+    "patientId": "P00433",
+    "encounterId": "E00433",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-433-433",
+    "patientId": "P00434",
+    "encounterId": "E00434",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-434-434",
+    "patientId": "P00435",
+    "encounterId": "E00435",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-435-435",
+    "patientId": "P00436",
+    "encounterId": "E00436",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-436-436",
+    "patientId": "P00437",
+    "encounterId": "E00437",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-437-437",
+    "patientId": "P00438",
+    "encounterId": "E00438",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-438-438",
+    "patientId": "P00439",
+    "encounterId": "E00439",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-439-439",
+    "patientId": "P00440",
+    "encounterId": "E00440",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-440-440",
+    "patientId": "P00441",
+    "encounterId": "E00441",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-441-441",
+    "patientId": "P00442",
+    "encounterId": "E00442",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-442-442",
+    "patientId": "P00443",
+    "encounterId": "E00443",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-443-443",
+    "patientId": "P00444",
+    "encounterId": "E00444",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-444-444",
+    "patientId": "P00445",
+    "encounterId": "E00445",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-445-445",
+    "patientId": "P00446",
+    "encounterId": "E00446",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-446-446",
+    "patientId": "P00447",
+    "encounterId": "E00447",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-447-447",
+    "patientId": "P00448",
+    "encounterId": "E00448",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-448-448",
+    "patientId": "P00449",
+    "encounterId": "E00449",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-449-449",
+    "patientId": "P00450",
+    "encounterId": "E00450",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-450-450",
+    "patientId": "P00451",
+    "encounterId": "E00451",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-451-451",
+    "patientId": "P00452",
+    "encounterId": "E00452",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-452-452",
+    "patientId": "P00453",
+    "encounterId": "E00453",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-453-453",
+    "patientId": "P00454",
+    "encounterId": "E00454",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-454-454",
+    "patientId": "P00455",
+    "encounterId": "E00455",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-455-455",
+    "patientId": "P00456",
+    "encounterId": "E00456",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-456-456",
+    "patientId": "P00457",
+    "encounterId": "E00457",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-457-457",
+    "patientId": "P00458",
+    "encounterId": "E00458",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-458-458",
+    "patientId": "P00459",
+    "encounterId": "E00459",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-459-459",
+    "patientId": "P00460",
+    "encounterId": "E00460",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-460-460",
+    "patientId": "P00461",
+    "encounterId": "E00461",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-461-461",
+    "patientId": "P00462",
+    "encounterId": "E00462",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-462-462",
+    "patientId": "P00463",
+    "encounterId": "E00463",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-463-463",
+    "patientId": "P00464",
+    "encounterId": "E00464",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-464-464",
+    "patientId": "P00465",
+    "encounterId": "E00465",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-465-465",
+    "patientId": "P00466",
+    "encounterId": "E00466",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-466-466",
+    "patientId": "P00467",
+    "encounterId": "E00467",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-467-467",
+    "patientId": "P00468",
+    "encounterId": "E00468",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-468-468",
+    "patientId": "P00469",
+    "encounterId": "E00469",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-469-469",
+    "patientId": "P00470",
+    "encounterId": "E00470",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-470-470",
+    "patientId": "P00471",
+    "encounterId": "E00471",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-471-471",
+    "patientId": "P00472",
+    "encounterId": "E00472",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-472-472",
+    "patientId": "P00473",
+    "encounterId": "E00473",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-473-473",
+    "patientId": "P00474",
+    "encounterId": "E00474",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-474-474",
+    "patientId": "P00475",
+    "encounterId": "E00475",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-475-475",
+    "patientId": "P00476",
+    "encounterId": "E00476",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-476-476",
+    "patientId": "P00477",
+    "encounterId": "E00477",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-477-477",
+    "patientId": "P00478",
+    "encounterId": "E00478",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-478-478",
+    "patientId": "P00479",
+    "encounterId": "E00479",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-479-479",
+    "patientId": "P00480",
+    "encounterId": "E00480",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-480-480",
+    "patientId": "P00481",
+    "encounterId": "E00481",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-481-481",
+    "patientId": "P00482",
+    "encounterId": "E00482",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-482-482",
+    "patientId": "P00483",
+    "encounterId": "E00483",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-483-483",
+    "patientId": "P00484",
+    "encounterId": "E00484",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-484-484",
+    "patientId": "P00485",
+    "encounterId": "E00485",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-485-485",
+    "patientId": "P00486",
+    "encounterId": "E00486",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-486-486",
+    "patientId": "P00487",
+    "encounterId": "E00487",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-487-487",
+    "patientId": "P00488",
+    "encounterId": "E00488",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-488-488",
+    "patientId": "P00489",
+    "encounterId": "E00489",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-489-489",
+    "patientId": "P00490",
+    "encounterId": "E00490",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-490-490",
+    "patientId": "P00491",
+    "encounterId": "E00491",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-491-491",
+    "patientId": "P00492",
+    "encounterId": "E00492",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-492-492",
+    "patientId": "P00493",
+    "encounterId": "E00493",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-493-493",
+    "patientId": "P00494",
+    "encounterId": "E00494",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-494-494",
+    "patientId": "P00495",
+    "encounterId": "E00495",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-495-495",
+    "patientId": "P00496",
+    "encounterId": "E00496",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-496-496",
+    "patientId": "P00497",
+    "encounterId": "E00497",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-497-497",
+    "patientId": "P00498",
+    "encounterId": "E00498",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-498-498",
+    "patientId": "P00499",
+    "encounterId": "E00499",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  },
+  {
+    "id": "care_plans-499-499",
+    "patientId": "P00500",
+    "encounterId": "E00500",
+    "synthetic": true,
+    "status": "draft",
+    "description": "Review recorded observations and reconcile medication information"
+  }
+]

@@ -1,0 +1,569 @@
+[
+  {
+    "id": "A2",
+    "patientId": "P00003",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A10",
+    "patientId": "P00011",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A18",
+    "patientId": "P00019",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A26",
+    "patientId": "P00027",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A34",
+    "patientId": "P00035",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A42",
+    "patientId": "P00043",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A50",
+    "patientId": "P00051",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A58",
+    "patientId": "P00059",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A66",
+    "patientId": "P00067",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A74",
+    "patientId": "P00075",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A82",
+    "patientId": "P00083",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A90",
+    "patientId": "P00091",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A98",
+    "patientId": "P00099",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A106",
+    "patientId": "P00107",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A114",
+    "patientId": "P00115",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A122",
+    "patientId": "P00123",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A130",
+    "patientId": "P00131",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A138",
+    "patientId": "P00139",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A146",
+    "patientId": "P00147",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A154",
+    "patientId": "P00155",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A162",
+    "patientId": "P00163",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A170",
+    "patientId": "P00171",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A178",
+    "patientId": "P00179",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A186",
+    "patientId": "P00187",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A194",
+    "patientId": "P00195",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A202",
+    "patientId": "P00203",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A210",
+    "patientId": "P00211",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A218",
+    "patientId": "P00219",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A226",
+    "patientId": "P00227",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A234",
+    "patientId": "P00235",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A242",
+    "patientId": "P00243",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A250",
+    "patientId": "P00251",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A258",
+    "patientId": "P00259",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A266",
+    "patientId": "P00267",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A274",
+    "patientId": "P00275",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A282",
+    "patientId": "P00283",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A290",
+    "patientId": "P00291",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A298",
+    "patientId": "P00299",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A306",
+    "patientId": "P00307",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A314",
+    "patientId": "P00315",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A322",
+    "patientId": "P00323",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A330",
+    "patientId": "P00331",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A338",
+    "patientId": "P00339",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A346",
+    "patientId": "P00347",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A354",
+    "patientId": "P00355",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A362",
+    "patientId": "P00363",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A370",
+    "patientId": "P00371",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A378",
+    "patientId": "P00379",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A386",
+    "patientId": "P00387",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A394",
+    "patientId": "P00395",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A402",
+    "patientId": "P00403",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A410",
+    "patientId": "P00411",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A418",
+    "patientId": "P00419",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A426",
+    "patientId": "P00427",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A434",
+    "patientId": "P00435",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A442",
+    "patientId": "P00443",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A450",
+    "patientId": "P00451",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A458",
+    "patientId": "P00459",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A466",
+    "patientId": "P00467",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A474",
+    "patientId": "P00475",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A482",
+    "patientId": "P00483",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A490",
+    "patientId": "P00491",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  },
+  {
+    "id": "A498",
+    "patientId": "P00499",
+    "substance": "amoxicillin",
+    "status": "known",
+    "verificationStatus": "synthetic-unverified",
+    "reaction": null,
+    "missingReason": "not elicited"
+  }
+]
